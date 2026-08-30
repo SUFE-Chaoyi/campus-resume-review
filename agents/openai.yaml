@@ -1,0 +1,7 @@
+interface:
+  display_name: "校招简历严格评审"
+  short_description: "从岗位与企业场景审查校招简历并给出可信改写"
+  default_prompt: "Use $campus-resume-review to strictly review this campus resume, identify evidence-backed risks, and provide truthful improvements."
+
+policy:
+  allow_implicit_invocation: true
